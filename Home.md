@@ -4,7 +4,7 @@
 
 ### Roll Dialog
 
-To display the dialog that roll the dice, create a macro in your hotbar with the following script:
+To display the dialog that rolls the dice, create a macro in your hotbar with the following script:
 ```js
 game.t2k4e.roller.taskCheck({ rof: 6 });
 ```
