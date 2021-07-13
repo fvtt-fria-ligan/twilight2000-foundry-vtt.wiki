@@ -1,5 +1,8 @@
 # Welcome to the T2K4E wiki!
 
+> :warning: **Work In Progress**<br/>
+> A user manual will be added soon!
+
 ## Useful Macros
 
 ### Roll Dialog
