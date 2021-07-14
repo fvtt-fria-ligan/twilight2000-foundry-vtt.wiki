@@ -3,6 +3,9 @@
 > :warning: **Work In Progress**<br/>
 > A user manual will be added soon!
 
+- ### [[Character]]
+- ### [[Weapon]]
+
 ## Useful Macros
 
 ### Roll Dialog
