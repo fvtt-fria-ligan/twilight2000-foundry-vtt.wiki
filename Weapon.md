@@ -23,6 +23,8 @@
 
 ![](https://i.imgur.com/RKUKnN7.png)
 
-2. Create a Weapon item with the same Ammo Identifier in the `Ammo` field. Then, in the Magazine drop-down, choose one of the available magazine of the same type. If you choose the weapon's name, it will consume it's quantity units instead.
+2. Create a Weapon item with the same Ammo Identifier in the `Ammo` field. Then, in the Magazine drop-down, choose one of the available magazine of the same type.
 
 ![](https://i.imgur.com/4Y2qHkD.png)
+
+> :information_source: **Note:** If you choose the weapon's name as the magazine, it will consume it's quantity units instead. One unit is consumed per results on the ammo dice rolled (if any). If you want to consume always and only 1 unit per use, instead you should use the "Disposable" property.
