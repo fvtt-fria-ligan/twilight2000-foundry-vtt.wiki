@@ -19,11 +19,9 @@
 
 ## How To Load Your Weapon
 
-1. Create an Ammunition item with an `Ammo Identifier`:
+1. Create an Ammunition item.
 
-![](https://i.imgur.com/RKUKnN7.png)
-
-2. Create a Weapon item with the same Ammo Identifier in the `Ammo` field. Then, in the Magazine drop-down, choose one of the available magazine of the same type.
+2. Create a Weapon item. Then, in the Magazine drop-down, choose one of the available magazine in the character's inventory.
 
 ![](https://i.imgur.com/4Y2qHkD.png)
 
