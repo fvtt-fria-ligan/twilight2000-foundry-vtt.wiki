@@ -35,4 +35,5 @@ game.tables.getName('Initiative').draw();
 3. Create another macro for **Reset Initiative**:
 ```js
 game.tables.getName('Initiative').reset();
+ui.notifications.info('Initiative Reset');
 ```
