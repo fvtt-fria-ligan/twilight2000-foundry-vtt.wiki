@@ -10,7 +10,7 @@
 6. The magazine loaded (see below)
 7. The weapon's properties:
   - **Two-Handed:** Whether the weapon uses both hands
-  - ~~Ammo-Belt~~: *Deprecated*
+  - **Ammo-Belt:** Whether the encumbrance of the magazine loaded in the weapon should be counted.
   - **Mounted:** Whether the weapon can only be used if mounted
   - **Armored:** Whether the weapon is armored (used to calculate vehicle damage)
   - **Disposable:** *(mostly for grenades)* Whether a unit of this item should be discarded after use
