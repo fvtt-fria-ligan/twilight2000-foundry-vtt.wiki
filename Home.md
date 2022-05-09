@@ -5,6 +5,7 @@
 
 - ### [[Character]]
 - ### [[Weapon]]
+- ### [[Damage]]
 
 ## Useful Macros
 
